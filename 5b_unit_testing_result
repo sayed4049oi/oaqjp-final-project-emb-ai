@@ -1,0 +1,9 @@
+test_blank_input_returns_none_scores (test_emotion_detection.EmotionDetectorTests.test_blank_input_returns_none_scores) ... ok
+test_dominant_emotions (test_emotion_detection.EmotionDetectorTests.test_dominant_emotions) ... ok
+test_watson_bad_request_returns_none_scores (test_emotion_detection.EmotionDetectorTests.test_watson_bad_request_returns_none_scores) ... ok
+test_watson_scores_are_formatted_and_dominant_selected (test_emotion_detection.EmotionDetectorTests.test_watson_scores_are_formatted_and_dominant_selected) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
